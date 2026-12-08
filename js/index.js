@@ -10,12 +10,12 @@ const panier = new Panier();
 panier.render();
 
 icone.addEventListener("click",()=>{
-    panie.classList.toggle("visible")
+    panie.classList.toggle("visible");
 })
 
 
 
-fetch("../pictures.json").then((response)=>response.json()).then((produits)=>{
+fetch("./pictures.json").then((response)=>response.json()).then((produits)=>{
     
     const prods = new ListeProduit(produits);
     carte.innerHTML = prods.carte();

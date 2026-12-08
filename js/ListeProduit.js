@@ -26,9 +26,7 @@ export class ListeProduit{
                 const div = document.createElement('div');
                 div.className="lepanier";
 
-                panier.afficherProduit(produit.id,produit.prix,produit.nom);
-
-                
+                panier.afficherProduit(produit.id,produit.prix,produit.nom);         
             });
             
         });
