@@ -9,7 +9,7 @@ export class CarteProduit{
         
         return`
             <div class="contenu-class">
-                <img src="../${this.url}" alt="${this.img}" class="image">
+                <img src="./${this.url}" alt="${this.nom}" class="image">
                 <h3>${this.nom}</h3>
                 <p class="prix">${this.prix}</p>
                 <button class="plus" >+</button>
@@ -17,5 +17,5 @@ export class CarteProduit{
             </div>
         `
 
-    } 
+    }
 }
